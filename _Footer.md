@@ -1,24 +1,12 @@
-### Navigation
-- Home
-- User Guide
-- API Reference
-
 ### Contact
-- Support
-- Community Forum
+- Jablonski@3sconsult.de
 
 ### Resources
-- Official Website
-- Related Project
-
-### Legal
-- License
-- © 2025 Your Project Name
+- [Documentation](https://aw3s.github.io/PT3S/index.html)
+- [PyPI](https://pypi.org/project/PT3S/)
 
 ### Contributors
-- Contributing Guidelines
-- Acknowledgments
+- Contact Jablonski@3sconsult.de to become a contributor
 
-### Version
-- Current version: 1.0.0
-- Release Notes
+### Release Notes
+[- Release Notes](https://aw3s.github.io/PT3S/releases.html)
