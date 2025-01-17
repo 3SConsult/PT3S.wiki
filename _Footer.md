@@ -9,4 +9,4 @@
 - Contact Jablonski@3sconsult.de to become a contributor
 
 ### Release Notes
-[- Release Notes](https://aw3s.github.io/PT3S/releases.html)
+- [Release Notes](https://aw3s.github.io/PT3S/releases.html)
